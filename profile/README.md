@@ -16,6 +16,6 @@ Memory, a work tracker and a check on every shell command for coding agents (Cla
 | [vissue](https://github.com/leidarljos/vissue) | What does this node stand on, and who agrees? |
 | [claimdag](https://github.com/leidarljos/claimdag) | What is this session handing out? |
 
-[ljos-policyd](https://github.com/leidarljos/ljos-policyd) is argv law, not a store. Completing a claimdag node does not close a ticket. [phronesis](https://github.com/leidarljos/phronesis) is the policy library behind that check when the binary is linked to it.
+[ljos-policyd](https://github.com/leidarljos/ljos-policyd) is argv law, not a store. Completing a claimdag node does not close a ticket. [phronesis](https://github.com/leidarljos/phronesis) is the policy library behind that check when the binary is linked to it. [kitline](https://github.com/leidarljos/kitline) grades workspace branches and produces deterministic landing plans.
 
 Site: [leidarljos.github.io](https://leidarljos.github.io) · first write: [Write one claim. Search it back.](https://leidarljos.github.io/docs/start/) · the name: [About](https://leidarljos.github.io/docs/about/)
